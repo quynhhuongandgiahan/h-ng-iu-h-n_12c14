@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu phương pháp học tập | Hương + Hân</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #0f2027;
+      background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+      color: #fff;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.6);
+      backdrop-filter: blur(10px);
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    nav h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #00eaff;
+    }
+
+    .hero {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #00eaff;
+      margin-bottom: 20px;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero span {
+      color: #00eaff;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin: auto;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    section h3 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    section h3::after {
+      content: '';
+      width: 80px;
+      height: 4px;
+      background: #00eaff;
+      display: block;
+      margin: 12px auto 0;
+    }
+
+    .timeline {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .timeline-item {
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 15px;
+      margin-bottom: 25px;
+      transition: transform 0.3s;
+    }
+
+    .timeline-item:hover {
+      transform: translateY(-6px);
+    }
+
+    .timeline-item h4 {
+      color: #00eaff;
+      margin-bottom: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.08);
+      padding: 20px;
+      border-radius: 18px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0,234,255,0.25);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    @media (max-width: 768px) {
+      .hero h2 {
+        font-size: 32px;
+      }
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <h1>MyPortfolio</h1>
+  <ul>
+    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#timeline">Học tập</a></li>
+    <li><a href="#projects">Dự án</a></li>
+    <li><a href="#contact">Liên hệ</a></li>
+  </ul>
+</nav>
+
+<div class="hero" id="about">
+  <div>
+    <img src="huhu.jpg" alt="Avatar">
+    <h2>Xin chào, chúng mình là <span>Hương và Hân</span></h2>
+    <p>
+      Xin chào các bạn, chúng mình là hai học sinh đến từ lớp 12C14. Đây là Blog chung của tụi mình, được thành lập ra để chia sẻ những        kiến thức về "NHỮNG PHƯƠNG PHÁP HỌC TẬP" cho toàn thể học sinh lớp 12C14. Đảm bảo cho tất cả các bạn học sinh đều nắm rõ được kĩ năng về "NHỮNG PHƯƠNG PHÁP HỌC TẬP". 
+    </p>
+  </div>
+</div>
+
+<section id="timeline">
+  <h3>Sở thích và hình ảnh</h3>
+  <div class="timeline">
+    <div class="timeline-item">
+      <p>Học tập và rèn luyện kiến thức nền tảng, tham gia các hoạt động ngoại khóa.</p>
+    </div>
+    <div class="timeline-item">
+      <p>Phát triển kỹ năng tin học, thiết kế web, thuyết trình và làm việc nhóm.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h3>Dự án & Sản phẩm</h3>
+  <div class="projects">
+    <div class="project-card">
+      <img src="mind-map.jpg" alt="Project 1">
+      <h4>Sơ đồ tư duy (Mind Mapping)</h4>
+      <p>Mindmap sử dụng nhánh, hình ảnh và màu sắc để kết nối các ý tưởng.
+Phương pháp này kích thích não phải – nơi xử lý hình ảnh, giúp tổng hợp cả chương học chỉ trong một trang giấy và giúp ghi nhớ nhanh hơn.</p>
+    </div>
+    <div class="project-card">
+      <img src="tin.png" alt="Project 2">
+      <h4>Spaced Repetition (Lặp lại ngắt quãng)</h4>
+      <p>Ôn lại thông tin vào các mốc: 1 ngày – 3 ngày – 1 tuần – 1 tháng.
+Phương pháp này giúp chống lại “đường cong quên lãng” và chuyển kiến thức từ trí nhớ ngắn hạn sang dài hạn.</p>
+    </div>
+    <div class="project-card">
+      <img src="tinhoc.avif" alt="Project 3">
+      <h4>Phương pháp Pomodoro</h4>
+      <p>Chia thời gian học thành các phiên 25 phút tập trung + 5 phút nghỉ.
+Phương pháp Pomodoro giúp duy trì sự tỉnh táo, hạn chế mệt mỏi và tăng hiệu suất trong thời gian dài. Đây là cách học phổ biến nhất khi ôn thi hoặc làm việc sâu.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <p>© 2026 Hương Thái</p>
+  <p>Email: huongthai@example.com | Facebook: fb.com/huongthai</p>
+</footer>
+
+</body>
+</html>
